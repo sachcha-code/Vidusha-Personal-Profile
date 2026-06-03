@@ -1,0 +1,1268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vidusha Nathavitharana — Content Strategy Deck 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#060609;
+  --s1:#0D0D12;
+  --s2:#13131A;
+  --s3:#1C1C26;
+  --s4:#252530;
+  --lime:#CCFF00;
+  --lime2:rgba(204,255,0,0.08);
+  --white:#F0F0EA;
+  --mid:#7070A0;
+  --mute:#3A3A50;
+  --ln:#3D9BE9;
+  --fb:#5B9CF5;
+  --ig:#F0628E;
+  --gold:#FFB800;
+  --tk:#00e5cc;
+  --fd:'Bebas Neue',sans-serif;
+  --fb2:'Outfit',sans-serif;
+  --slide-w:1280px;
+  --slide-h:720px;
+}
+
+html,body{width:100%;height:100%;overflow:hidden;background:#000;font-family:var(--fb2)}
+
+/* ── DECK WRAPPER ── */
+.deck{
+  width:var(--slide-w);
+  height:var(--slide-h);
+  position:absolute;
+  top:50%;left:50%;
+  transform:translate(-50%,-50%) scale(var(--scale,1));
+  transform-origin:center center;
+}
+
+/* ── SLIDES ── */
+.slide{
+  width:var(--slide-w);
+  height:var(--slide-h);
+  position:absolute;
+  top:0;left:0;
+  background:var(--bg);
+  opacity:0;
+  pointer-events:none;
+  transition:opacity .5s ease;
+  overflow:hidden;
+}
+.slide.active{opacity:1;pointer-events:all}
+
+/* ── NAV ── */
+.nav{
+  position:fixed;bottom:28px;left:50%;transform:translateX(-50%);
+  display:flex;align-items:center;gap:16px;
+  background:rgba(13,13,18,0.92);backdrop-filter:blur(20px);
+  border:1px solid rgba(255,255,255,.08);
+  padding:10px 20px;border-radius:50px;z-index:999;
+}
+.nav-btn{
+  width:36px;height:36px;border:none;background:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  color:var(--mid);font-size:18px;border-radius:50%;
+  transition:all .2s;
+}
+.nav-btn:hover{background:var(--s3);color:var(--white)}
+.nav-dots{display:flex;gap:6px;align-items:center}
+.nav-dot{
+  width:6px;height:6px;border-radius:50%;background:var(--mute);
+  cursor:pointer;transition:all .25s;
+}
+.nav-dot.on{width:24px;border-radius:3px;background:var(--lime)}
+.slide-counter{
+  font-family:var(--fd);font-size:14px;color:var(--mid);
+  letter-spacing:.06em;min-width:40px;text-align:center;
+}
+
+/* ── SHARED ELEMENTS ── */
+.slide-num{
+  position:absolute;top:32px;right:40px;
+  font-family:var(--fd);font-size:13px;color:var(--mute);
+  letter-spacing:.2em;
+}
+.accent-bar{
+  position:absolute;left:0;top:0;bottom:0;width:5px;
+  background:var(--lime);
+}
+.chip{
+  display:inline-block;
+  font-family:var(--fb2);font-size:10px;font-weight:700;
+  letter-spacing:.22em;text-transform:uppercase;color:var(--lime);
+  margin-bottom:10px;
+}
+.big-label{
+  font-family:var(--fd);font-size:64px;color:var(--white);
+  line-height:.95;letter-spacing:.01em;
+}
+.big-label em{color:var(--lime);font-style:normal}
+
+/* noise overlay */
+.noise{
+  position:absolute;inset:0;pointer-events:none;z-index:1;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  opacity:.4;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   S L I D E  1  —  COVER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#s1{background:var(--bg)}
+#s1 .ghost{
+  position:absolute;
+  font-family:var(--fd);font-size:280px;color:rgba(204,255,0,.028);
+  top:50%;left:50%;transform:translate(-45%,-52%);
+  white-space:nowrap;pointer-events:none;letter-spacing:-.02em;
+  line-height:1;
+}
+#s1 .content{
+  position:absolute;left:60px;bottom:80px;right:380px;
+}
+#s1 .eyebrow{
+  font-size:11px;font-weight:700;letter-spacing:.26em;
+  text-transform:uppercase;color:var(--lime);margin-bottom:18px;
+  display:flex;align-items:center;gap:12px;
+}
+#s1 .eyebrow::before{content:'';width:28px;height:1px;background:var(--lime)}
+#s1 h1{
+  font-family:var(--fd);font-size:120px;color:var(--white);
+  line-height:.88;letter-spacing:-.01em;margin-bottom:6px;
+}
+#s1 h1 span{color:var(--lime)}
+#s1 .sub{font-size:14px;color:var(--mid);font-weight:300;margin-bottom:40px;margin-top:12px;letter-spacing:.04em}
+#s1 .tags{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:40px}
+#s1 .tag{
+  font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  padding:5px 14px;border:1px solid var(--mute);color:var(--mid);
+}
+#s1 .stats{display:flex;gap:0}
+#s1 .stat{padding:16px 28px;background:var(--s2);border:1px solid var(--s4)}
+#s1 .stat-n{font-family:var(--fd);font-size:32px;line-height:1}
+#s1 .stat-l{font-size:9px;color:var(--mid);text-transform:uppercase;letter-spacing:.12em;margin-top:3px}
+#s1 .right-panel{
+  position:absolute;right:0;top:0;bottom:0;width:360px;
+  background:var(--s1);border-left:1px solid var(--s4);
+  display:flex;flex-direction:column;justify-content:center;
+  align-items:center;gap:0;
+}
+#s1 .rp-item{
+  width:100%;padding:24px 36px;border-bottom:1px solid var(--s4);
+  display:flex;align-items:center;gap:18px;
+}
+#s1 .rp-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+#s1 .rp-label{font-size:10px;color:var(--mid);text-transform:uppercase;letter-spacing:.1em;margin-bottom:4px}
+#s1 .rp-val{font-family:var(--fd);font-size:26px;color:var(--white)}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   S L I D E  2  —  CONTENT DIRECTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#s2 .half{
+  position:absolute;top:80px;bottom:0;width:50%;
+  display:flex;flex-direction:column;justify-content:flex-end;
+  padding:50px 44px;
+}
+#s2 .half.left{left:0;border-right:1px solid var(--s4)}
+#s2 .half.right{right:0}
+#s2 .style-num{
+  font-family:var(--fd);font-size:160px;color:rgba(255,255,255,.04);
+  line-height:1;position:absolute;top:30px;
+}
+#s2 .style-tag{
+  font-size:9px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;
+  padding:4px 10px;border:1px solid;margin-bottom:20px;display:inline-block;
+}
+#s2 .style-name{font-family:var(--fd);font-size:52px;color:var(--white);line-height:.95;margin-bottom:16px}
+#s2 .style-items{list-style:none;display:flex;flex-direction:column;gap:0}
+#s2 .style-item{
+  padding:12px 0;border-bottom:1px solid var(--s4);
+  display:flex;gap:14px;align-items:flex-start;
+}
+#s2 .style-item:last-child{border-bottom:none}
+#s2 .si-icon{font-size:14px;flex-shrink:0;margin-top:1px}
+#s2 .si-text{font-size:12px;color:var(--mid);line-height:1.5;font-weight:400}
+#s2 .si-text strong{color:var(--white);font-weight:600;display:block;margin-bottom:2px;font-size:13px}
+#s2 .header-bar{
+  position:absolute;top:0;left:0;right:0;height:80px;
+  background:var(--s2);border-bottom:1px solid var(--s4);
+  display:flex;align-items:center;padding:0 44px;gap:16px;
+}
+#s2 .blend-label{
+  position:absolute;top:calc(50% + 40px);left:50%;transform:translate(-50%,-50%);
+  display:flex;flex-direction:column;align-items:center;gap:8px;z-index:10;
+}
+#s2 .blend-circle{
+  width:70px;height:70px;border-radius:50%;
+  background:var(--bg);border:2px solid var(--lime);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--fd);font-size:9px;color:var(--lime);letter-spacing:.1em;
+  text-align:center;line-height:1.3;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   S L I D E  3  —  TARGET & OBJECTIVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#s3 .cards-row{
+  position:absolute;top:50%;left:60px;right:60px;
+  transform:translateY(-42%);
+  display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;
+}
+#s3 .obj-card{
+  background:var(--s2);border:1px solid var(--s4);
+  padding:36px 32px;position:relative;overflow:hidden;
+}
+#s3 .obj-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px}
+#s3 .obj-icon{font-size:40px;margin-bottom:20px;display:block}
+#s3 .obj-label{font-size:9px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--mid);margin-bottom:8px}
+#s3 .obj-val{font-family:var(--fd);font-size:52px;color:var(--white);line-height:.95;margin-bottom:8px}
+#s3 .obj-sub{font-size:12px;color:var(--mid);font-weight:300;line-height:1.5}
+#s3 .uk-bar{
+  position:absolute;bottom:60px;left:60px;right:60px;
+  background:var(--s2);border:1px solid var(--s4);
+  padding:18px 28px;display:flex;justify-content:space-between;align-items:center;
+}
+#s3 .uk-label{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--lime)}
+#s3 .uk-times{display:flex;gap:32px}
+#s3 .uk-time{text-align:center}
+#s3 .uk-time .t{font-family:var(--fd);font-size:20px;color:var(--white)}
+#s3 .uk-time .p{font-size:9px;color:var(--mid);letter-spacing:.08em;text-transform:uppercase;margin-top:2px}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   S L I D E  4  —  CONTENT PILLARS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#s4 .pillars{
+  position:absolute;top:120px;left:60px;right:60px;bottom:50px;
+  display:flex;flex-direction:column;gap:8px;
+}
+#s4 .pillar{
+  flex:1;background:var(--s2);
+  display:grid;grid-template-columns:4px 60px 1fr auto;
+  align-items:center;gap:0;
+  position:relative;overflow:hidden;
+  border:1px solid var(--s4);
+  transition:background .2s;cursor:default;
+}
+#s4 .pillar:hover{background:var(--s3)}
+#s4 .p-accent{width:4px;height:100%;flex-shrink:0;align-self:stretch}
+#s4 .p-num{
+  font-family:var(--fd);font-size:22px;color:var(--mute);
+  padding:0 12px;flex-shrink:0;
+}
+#s4 .p-body{padding:14px 20px}
+#s4 .p-title{font-size:15px;font-weight:600;color:var(--white);margin-bottom:3px}
+#s4 .p-sub{font-size:11px;color:var(--mid);font-weight:300}
+#s4 .p-dots{padding:0 28px;display:flex;gap:8px}
+#s4 .p-dot{
+  width:26px;height:26px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:8px;font-weight:700;letter-spacing:.04em;color:var(--bg);
+}
+#s4 .ghost-n{
+  position:absolute;right:100px;
+  font-family:var(--fd);font-size:90px;color:rgba(255,255,255,.025);
+  pointer-events:none;line-height:1;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   S L I D E  5  —  CONTENT VOLUME
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#s5 .vol-layout{
+  position:absolute;top:128px;left:60px;right:60px;bottom:50px;
+  display:grid;grid-template-columns:280px 1fr;gap:16px;
+}
+#s5 .big-count{
+  background:var(--lime);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:0;
+}
+#s5 .bc-num{font-family:var(--fd);font-size:160px;color:var(--bg);line-height:.85}
+#s5 .bc-lbl{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:rgba(0,0,0,.5)}
+#s5 .bc-sub{font-size:10px;color:rgba(0,0,0,.4);margin-top:6px;letter-spacing:.1em}
+#s5 .plat-cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+#s5 .pc{background:var(--s2);border:1px solid var(--s4);padding:28px 22px;position:relative;overflow:hidden}
+#s5 .pc::before{content:'';position:absolute;top:0;left:0;right:0;height:3px}
+#s5 .pc-name{font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:12px}
+#s5 .pc-num{font-family:var(--fd);font-size:90px;color:var(--white);line-height:.85;margin-bottom:10px}
+#s5 .pc-divider{height:1px;background:var(--s4);margin:14px 0}
+#s5 .pc-types{list-style:none;display:flex;flex-direction:column;gap:5px}
+#s5 .pc-types li{font-size:10.5px;color:var(--mid);font-weight:300;display:flex;gap:8px;align-items:center}
+#s5 .pc-types li::before{content:'→';font-size:9px;flex-shrink:0}
+#s5 .pc-total{font-size:10px;color:var(--mid);margin-top:12px;padding-top:12px;border-top:1px solid var(--s4)}
+#s5 .pc-total span{font-weight:600;color:var(--white)}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   S L I D E  6  —  4-WEEK CALENDAR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#s6 .cal-wrap{
+  position:absolute;top:120px;left:60px;right:60px;bottom:44px;
+  display:grid;grid-template-rows:32px 1fr 1fr 1fr 1fr;
+  grid-template-columns:54px 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  gap:3px;
+}
+#s6 .cal-corner{grid-column:1;grid-row:1;background:var(--s4)}
+#s6 .cal-day-hd{
+  background:var(--s3);display:flex;align-items:center;justify-content:center;
+  font-size:9px;font-weight:700;letter-spacing:.18em;color:var(--lime);
+}
+#s6 .cal-week{
+  display:flex;align-items:center;justify-content:center;
+  background:var(--s3);font-size:9px;font-weight:700;
+  letter-spacing:.12em;color:var(--mute);writing-mode:vertical-rl;
+  text-orientation:mixed;transform:rotate(180deg);
+}
+#s6 .cal-cell{
+  border:1px solid transparent;
+  padding:6px 7px;position:relative;overflow:hidden;
+  display:flex;flex-direction:column;justify-content:flex-start;
+  transition:filter .15s;cursor:default;
+}
+#s6 .cal-cell:hover{filter:brightness(1.18)}
+#s6 .cc-bar{position:absolute;top:0;left:0;right:0;height:2.5px}
+#s6 .cc-icon{font-size:13px;margin-bottom:3px;line-height:1}
+#s6 .cc-type{font-size:8.5px;font-weight:700;color:var(--white);line-height:1.25;margin-bottom:2px}
+#s6 .cc-platform{font-size:7.5px;color:var(--mid);font-weight:500;letter-spacing:.06em}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   S L I D E  7  —  HOOK FORMULAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#s7 .hooks-grid{
+  position:absolute;top:120px;left:60px;right:60px;bottom:44px;
+  display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:1fr 1fr;
+  gap:8px;
+}
+#s7 .hk{
+  background:var(--s2);border:1px solid var(--s4);
+  padding:28px 24px;position:relative;overflow:hidden;
+  transition:background .2s;cursor:default;
+}
+#s7 .hk:hover{background:var(--s3)}
+#s7 .hk::before{content:'';position:absolute;top:0;left:0;right:0;height:2.5px}
+#s7 .hk-n{
+  font-family:var(--fd);font-size:80px;color:rgba(255,255,255,.04);
+  position:absolute;bottom:-10px;right:14px;line-height:1;
+}
+#s7 .hk-type{font-size:9px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--lime);margin-bottom:12px}
+#s7 .hk-quote{font-size:14px;color:var(--white);line-height:1.5;font-weight:500;font-style:italic}
+#s7 .hk-quote em{color:var(--lime);font-style:normal;font-weight:700}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   S L I D E  8  —  MONTHLY RETAINER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#s8 .ret-layout{
+  position:absolute;inset:0;
+  display:grid;grid-template-columns:1fr 1fr;
+}
+#s8 .ret-left{
+  background:var(--lime);
+  display:flex;flex-direction:column;justify-content:center;
+  padding:60px 56px;
+}
+#s8 .ret-right{
+  background:var(--s2);border-left:1px solid var(--s4);
+  display:flex;flex-direction:column;justify-content:center;
+  padding:50px 48px;
+}
+#s8 .rl-eyebrow{font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:rgba(0,0,0,.4);margin-bottom:16px}
+#s8 .rl-title{font-family:var(--fd);font-size:44px;color:var(--bg);line-height:.95;margin-bottom:20px}
+#s8 .rl-price-wrap{display:flex;align-items:baseline;gap:8px;margin-bottom:6px}
+#s8 .rl-curr{font-size:20px;font-weight:600;color:var(--bg);margin-top:4px}
+#s8 .rl-price{font-family:var(--fd);font-size:96px;color:var(--bg);line-height:.85}
+#s8 .rl-per{font-size:15px;color:rgba(0,0,0,.4);font-weight:400}
+#s8 .rl-breakdown{
+  display:flex;gap:16px;margin-top:20px;padding-top:20px;
+  border-top:2px solid rgba(0,0,0,.15);
+}
+#s8 .rl-bd{text-align:center}
+#s8 .rl-bd .bn{font-family:var(--fd);font-size:32px;color:var(--bg);line-height:1}
+#s8 .rl-bd .bl{font-size:9px;color:rgba(0,0,0,.4);letter-spacing:.1em;text-transform:uppercase;margin-top:2px}
+#s8 .rr-heading{font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--lime);margin-bottom:20px}
+#s8 .ret-items{display:flex;flex-direction:column;gap:2px}
+#s8 .ret-item{
+  display:flex;gap:16px;align-items:center;
+  background:var(--s3);border:1px solid var(--s4);
+  padding:14px 18px;
+}
+#s8 .ri-icon{
+  width:36px;height:36px;background:var(--lime2);
+  border:1px solid rgba(204,255,0,.2);
+  display:flex;align-items:center;justify-content:center;
+  font-size:14px;flex-shrink:0;
+}
+#s8 .ri-title{font-size:12px;font-weight:600;color:var(--white);margin-bottom:2px}
+#s8 .ri-sub{font-size:10px;color:var(--mid);font-weight:300}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   S L I D E  9  —  GROWTH MILESTONES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#s9 .ms-layout{
+  position:absolute;top:120px;left:60px;right:60px;bottom:44px;
+  display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;
+}
+#s9 .ms-col{
+  background:var(--s2);border:1px solid var(--s4);
+  padding:32px 28px;position:relative;overflow:hidden;
+}
+#s9 .ms-col::before{content:'';position:absolute;top:0;left:0;right:0;height:3px}
+#s9 .ms-phase{font-size:9px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--mid);margin-bottom:10px}
+#s9 .ms-title{font-family:var(--fd);font-size:48px;color:var(--white);line-height:.95;margin-bottom:24px}
+#s9 .ms-rows{display:flex;flex-direction:column;gap:0}
+#s9 .ms-row{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:10px 0;border-bottom:1px solid var(--s4);
+}
+#s9 .ms-row:last-child{border-bottom:none}
+#s9 .ms-k{font-size:11px;color:var(--mid);font-weight:300}
+#s9 .ms-v{font-family:var(--fd);font-size:18px}
+#s9 .ms-ghost{
+  position:absolute;bottom:-20px;right:-10px;
+  font-family:var(--fd);font-size:140px;color:rgba(255,255,255,.022);
+  line-height:1;pointer-events:none;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   S L I D E  10  —  NEXT STEPS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#s10{display:block}
+#s10 .ns-steps{
+  position:absolute;top:128px;left:60px;right:60px;bottom:144px;
+  display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;
+}
+#s10 .ns-step{
+  background:var(--s2);border:1px solid var(--s4);
+  padding:32px 28px;position:relative;overflow:hidden;
+  display:flex;flex-direction:column;
+}
+#s10 .ns-step-n{
+  font-size:9px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--mute);
+}
+#s10 .ns-step-body{margin-top:auto}
+#s10 .ns-step-title{
+  font-family:var(--fd);font-size:48px;color:var(--white);
+  line-height:.95;margin-bottom:10px;
+}
+#s10 .ns-step-desc{
+  font-size:12px;color:var(--mid);font-weight:300;line-height:1.55;
+}
+#s10 .ns-ghost-n{
+  position:absolute;bottom:-12px;right:10px;
+  font-family:var(--fd);font-size:130px;color:rgba(255,255,255,.024);
+  line-height:1;pointer-events:none;
+}
+#s10 .ns-footer{
+  position:absolute;bottom:0;left:0;right:0;height:136px;
+  background:var(--s1);border-top:1px solid var(--s4);
+  display:flex;align-items:center;padding:0 60px;
+  justify-content:space-between;
+}
+#s10 .ns-attr{display:flex;flex-direction:column;gap:5px}
+#s10 .ns-attr-label{font-size:9px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+#s10 .ns-attr-name{font-family:var(--fd);font-size:26px;color:var(--white);line-height:1}
+#s10 .ns-attr-sub{font-size:10.5px;color:var(--mid);font-weight:300;letter-spacing:.02em}
+#s10 .ns-sep{width:1px;height:64px;background:var(--s4)}
+#s10 .ns-brand{display:flex;flex-direction:column;align-items:flex-end;gap:5px}
+#s10 .ns-brand-name{font-family:var(--fd);font-size:26px;color:var(--white);letter-spacing:.02em;line-height:1}
+#s10 .ns-brand-url{font-size:11px;color:var(--lime);font-weight:400;letter-spacing:.1em}
+</style>
+</head>
+<body>
+
+<div class="deck" id="deck">
+
+<!-- ════════════════════════════
+     SLIDE 01 — COVER
+════════════════════════════ -->
+<div class="slide active" id="s1">
+  <div class="noise"></div>
+  <div class="accent-bar"></div>
+  <div class="ghost">VN</div>
+
+  <div class="right-panel">
+    <div class="rp-item">
+      <div class="rp-dot" style="background:var(--ln)"></div>
+      <div>
+        <div class="rp-label">LinkedIn</div>
+        <div class="rp-val" style="color:var(--ln)">34,060</div>
+      </div>
+    </div>
+    <div class="rp-item">
+      <div class="rp-dot" style="background:var(--fb)"></div>
+      <div>
+        <div class="rp-label">Facebook</div>
+        <div class="rp-val" style="color:var(--fb)">4,900</div>
+      </div>
+    </div>
+    <div class="rp-item">
+      <div class="rp-dot" style="background:var(--ig)"></div>
+      <div>
+        <div class="rp-label">Instagram</div>
+        <div class="rp-val" style="color:var(--ig)">915</div>
+      </div>
+    </div>
+    <div class="rp-item">
+      <div class="rp-dot" style="background:var(--lime)"></div>
+      <div>
+        <div class="rp-label">Target Market</div>
+        <div class="rp-val" style="color:var(--lime);font-size:20px">United Kingdom</div>
+      </div>
+    </div>
+    <div class="rp-item" style="border:none">
+      <div class="rp-dot" style="background:var(--gold)"></div>
+      <div>
+        <div class="rp-label">Posting</div>
+        <div class="rp-val" style="color:var(--gold);font-size:20px">Every Day</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="eyebrow">Personal Brand · Content Strategy · 2025</div>
+    <h1>Vidusha<br><span>Nathavitharana</span></h1>
+    <div class="sub">Leadership Trainer · TEDx Speaker · Author · HR Consultant</div>
+    <div class="tags">
+      <div class="tag">🇬🇧 UK Audience</div>
+      <div class="tag">Daily Posting</div>
+      <div class="tag">Profile Awareness</div>
+      <div class="tag">Video Content</div>
+    </div>
+  </div>
+  <div class="slide-num">01 / 10</div>
+</div>
+
+<!-- ════════════════════════════
+     SLIDE 02 — CONTENT DIRECTION
+════════════════════════════ -->
+<div class="slide" id="s2">
+  <div class="noise"></div>
+  <div class="accent-bar"></div>
+
+  <div class="header-bar">
+    <div class="chip">02 / Content Direction</div>
+    <div style="font-family:'Bebas Neue';font-size:32px;color:var(--white);margin-left:16px">The Style & Voice</div>
+  </div>
+
+  <!-- Sinek side -->
+  <div class="half left" style="background:var(--s1)">
+    <div class="style-num">01</div>
+    <div class="style-tag" style="color:var(--ln);border-color:var(--ln)">Refined Authority</div>
+    <div class="style-name">Thought<br>Leader</div>
+    <ul class="style-items">
+      <li class="style-item">
+        <span class="si-icon">🖼</span>
+        <div class="si-text"><strong>Quote Cards</strong>Bold single insight. Clean, minimal design.</div>
+      </li>
+      <li class="style-item">
+        <span class="si-icon">🎙</span>
+        <div class="si-text"><strong>Short Clips</strong>Calm. Direct. One idea per video.</div>
+      </li>
+      <li class="style-item">
+        <span class="si-icon">📊</span>
+        <div class="si-text"><strong>Framework Carousels</strong>Step-by-step. Educational. High saves.</div>
+      </li>
+      <li class="style-item">
+        <span class="si-icon">✍️</span>
+        <div class="si-text"><strong>Story Posts</strong>One moment. One lesson. Deep resonance.</div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- GV side -->
+  <div class="half right" style="background:var(--bg)">
+    <div class="style-num" style="right:20px">02</div>
+    <div class="style-tag" style="color:var(--ig);border-color:var(--ig)">Raw Energy</div>
+    <div class="style-name">Street<br>Mentor</div>
+    <ul class="style-items">
+      <li class="style-item">
+        <span class="si-icon">📱</span>
+        <div class="si-text"><strong>Raw Reels</strong>Front camera. Unscripted. Real energy.</div>
+      </li>
+      <li class="style-item">
+        <span class="si-icon">🎬</span>
+        <div class="si-text"><strong>Document Moments</strong>Film what just happened. Ship it fast.</div>
+      </li>
+      <li class="style-item">
+        <span class="si-icon">⚡</span>
+        <div class="si-text"><strong>Provocation Posts</strong>Bold statement. Sparks debate. Gets shared.</div>
+      </li>
+      <li class="style-item">
+        <span class="si-icon">🎭</span>
+        <div class="si-text"><strong>Behind-the-Scenes</strong>Training room. Travel. Unfiltered.</div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Blend -->
+  <div class="blend-label">
+    <div class="blend-circle">VIDUSHA'S<br>BLEND</div>
+  </div>
+
+  <div style="position:absolute;bottom:20px;left:60px;right:60px;font-size:10px;color:var(--mute);font-weight:400;letter-spacing:.08em">
+    ✦ Video content provided by client — edited, captioned & scheduled by us
+  </div>
+  <div class="slide-num">02 / 10</div>
+</div>
+
+<!-- ════════════════════════════
+     SLIDE 03 — TARGET & OBJECTIVE
+════════════════════════════ -->
+<div class="slide" id="s3">
+  <div class="noise"></div>
+  <div class="accent-bar"></div>
+  <div style="position:absolute;top:32px;left:60px"><span class="chip">03 / Target & Objective</span></div>
+  <div style="position:absolute;top:60px;left:60px;font-family:'Bebas Neue';font-size:52px;color:var(--white)">Who. Why. What.</div>
+
+  <div class="cards-row">
+    <div class="obj-card" style="--ac:var(--ln)">
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--ln)"></div>
+      <span class="obj-icon">🇬🇧</span>
+      <div class="obj-label">Target Market</div>
+      <div class="obj-val" style="color:var(--ln)">United<br>Kingdom</div>
+      <div class="obj-sub">UK-based professionals, executives & decision-makers</div>
+    </div>
+    <div class="obj-card">
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--lime)"></div>
+      <span class="obj-icon">🎯</span>
+      <div class="obj-label">Objective</div>
+      <div class="obj-val" style="color:var(--lime)">Profile<br>Awareness</div>
+      <div class="obj-sub">Build Vidusha as the go-to leadership voice for UK audiences</div>
+    </div>
+    <div class="obj-card">
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--ig)"></div>
+      <span class="obj-icon">📅</span>
+      <div class="obj-label">Cadence</div>
+      <div class="obj-val" style="color:var(--ig)">Every<br>Day</div>
+      <div class="obj-sub">Consistent daily presence across all 3 platforms</div>
+    </div>
+  </div>
+
+  <div class="uk-bar">
+    <div class="uk-label">🕐 &nbsp; UK Peak Posting Times (GMT)</div>
+    <div class="uk-times">
+      <div class="uk-time">
+        <div class="t" style="color:var(--ln)">7–9 AM</div>
+        <div class="p">LinkedIn</div>
+      </div>
+      <div class="uk-time">
+        <div class="t" style="color:var(--fb)">12–3 PM</div>
+        <div class="p">Facebook</div>
+      </div>
+      <div class="uk-time">
+        <div class="t" style="color:var(--ig)">6–9 PM</div>
+        <div class="p">Instagram</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="slide-num">03 / 10</div>
+</div>
+
+<!-- ════════════════════════════
+     SLIDE 04 — CONTENT PILLARS
+════════════════════════════ -->
+<div class="slide" id="s4">
+  <div class="noise"></div>
+  <div class="accent-bar"></div>
+  <div style="position:absolute;top:32px;left:60px"><span class="chip">04 / Content Pillars</span></div>
+  <div style="position:absolute;top:60px;left:60px;font-family:'Bebas Neue';font-size:52px;color:var(--white)">Five Owned <em style="color:var(--lime);font-style:normal">Territories</em></div>
+
+  <div class="pillars">
+    <!-- Pillar 1 -->
+    <div class="pillar">
+      <div class="p-accent" style="background:var(--lime)"></div>
+      <div class="p-num">01</div>
+      <div class="p-body">
+        <div class="p-title">Leadership That Grows People</div>
+        <div class="p-sub">The farming metaphor · Vidusha's core IP · Nobody else owns this</div>
+      </div>
+      <div class="ghost-n">01</div>
+      <div class="p-dots">
+        <div class="p-dot" style="background:var(--ln)">LI</div>
+        <div class="p-dot" style="background:var(--fb)">FB</div>
+        <div class="p-dot" style="background:var(--ig)">IG</div>
+      </div>
+    </div>
+    <!-- Pillar 2 -->
+    <div class="pillar">
+      <div class="p-accent" style="background:var(--gold)"></div>
+      <div class="p-num">02</div>
+      <div class="p-body">
+        <div class="p-title">The ROI of Leadership Training</div>
+        <div class="p-sub">TEDx framework · Globally unique · Owned territory</div>
+      </div>
+      <div class="ghost-n">02</div>
+      <div class="p-dots">
+        <div class="p-dot" style="background:var(--ln)">LI</div>
+        <div class="p-dot" style="background:var(--fb)">FB</div>
+        <div class="p-dot" style="background:rgba(255,255,255,.1);color:var(--mute)">IG</div>
+      </div>
+    </div>
+    <!-- Pillar 3 -->
+    <div class="pillar">
+      <div class="p-accent" style="background:var(--ln)"></div>
+      <div class="p-num">03</div>
+      <div class="p-body">
+        <div class="p-title">25 Years of Field Stories</div>
+        <div class="p-sub">World Bank · Nike India · UN · Real rooms · Real lessons</div>
+      </div>
+      <div class="ghost-n">03</div>
+      <div class="p-dots">
+        <div class="p-dot" style="background:var(--ln)">LI</div>
+        <div class="p-dot" style="background:var(--fb)">FB</div>
+        <div class="p-dot" style="background:var(--ig)">IG</div>
+      </div>
+    </div>
+    <!-- Pillar 4 -->
+    <div class="pillar">
+      <div class="p-accent" style="background:var(--ig)"></div>
+      <div class="p-num">04</div>
+      <div class="p-body">
+        <div class="p-title">70+ Books — All Free</div>
+        <div class="p-sub">booksbyv.com · A promise kept · No other author does this</div>
+      </div>
+      <div class="ghost-n">04</div>
+      <div class="p-dots">
+        <div class="p-dot" style="background:var(--ln)">LI</div>
+        <div class="p-dot" style="background:var(--fb)">FB</div>
+        <div class="p-dot" style="background:var(--ig)">IG</div>
+      </div>
+    </div>
+    <!-- Pillar 5 -->
+    <div class="pillar">
+      <div class="p-accent" style="background:var(--fb)"></div>
+      <div class="p-num">05</div>
+      <div class="p-body">
+        <div class="p-title">The Person Behind the Brand</div>
+        <div class="p-sub">Son · Husband · Father · Eternal optimist · The human side</div>
+      </div>
+      <div class="ghost-n">05</div>
+      <div class="p-dots">
+        <div class="p-dot" style="background:var(--ln)">LI</div>
+        <div class="p-dot" style="background:var(--fb)">FB</div>
+        <div class="p-dot" style="background:var(--ig)">IG</div>
+      </div>
+    </div>
+  </div>
+  <div class="slide-num">04 / 10</div>
+</div>
+
+<!-- ════════════════════════════
+     SLIDE 05 — CONTENT VOLUME
+════════════════════════════ -->
+<div class="slide" id="s5">
+  <div class="noise"></div>
+  <div class="accent-bar"></div>
+  <div style="position:absolute;top:32px;left:60px"><span class="chip">05 / Content Volume</span></div>
+  <div style="position:absolute;top:60px;left:60px;font-family:'Bebas Neue';font-size:52px;color:var(--white)">30 Posts. <em style="color:var(--lime);font-style:normal">Every Single Day.</em> LinkedIn First. Everywhere.</div>
+
+  <div class="vol-layout">
+    <!-- Left hero stat -->
+    <div class="big-count">
+      <div class="bc-num">30</div>
+      <div class="bc-lbl">LinkedIn Posts</div>
+      <div class="bc-sub">Every. Single. Day.</div>
+      <div style="width:75%;height:1px;background:rgba(0,0,0,.22);margin:16px auto"></div>
+    </div>
+    <!-- Right: 4 platform columns -->
+    <div class="plat-cols" style="grid-template-columns:1fr 1fr 1fr 1fr">
+      <!-- LinkedIn — PRIMARY -->
+      <div class="pc">
+        <div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--ln)"></div>
+        <div class="pc-name" style="color:var(--ln)">LinkedIn</div>
+        <div style="display:inline-block;font-size:7.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--lime);background:var(--lime2);border:1px solid rgba(204,255,0,.25);padding:2px 8px;margin-bottom:8px">★ PRIMARY</div>
+        <div class="pc-num" style="font-size:76px">30</div>
+        <div class="pc-divider"></div>
+        <ul class="pc-types">
+          <li>Story posts</li>
+          <li>Framework carousels</li>
+          <li>#AskV replies</li>
+          <li>Provocation posts</li>
+          <li>Book insights</li>
+        </ul>
+        <div class="pc-total">Goal: <span style="color:var(--ln)">34K → 100K</span></div>
+      </div>
+      <!-- Instagram — cross-posted -->
+      <div class="pc">
+        <div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--ig)"></div>
+        <div class="pc-name" style="color:var(--ig)">Instagram</div>
+        <div style="display:inline-block;font-size:7.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--mid);background:var(--s3);border:1px solid var(--s4);padding:2px 8px;margin-bottom:8px">↓ CROSS-POSTED</div>
+        <div class="pc-num" style="font-size:76px">30</div>
+        <div class="pc-divider"></div>
+        <ul class="pc-types">
+          <li>Reels (adapted)</li>
+          <li>Quote carousels</li>
+          <li>Human moments</li>
+          <li>Daily stories</li>
+        </ul>
+        <div class="pc-total">Goal: <span style="color:var(--ig)">915 → 15K</span></div>
+      </div>
+      <!-- Facebook — cross-posted -->
+      <div class="pc">
+        <div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--fb)"></div>
+        <div class="pc-name" style="color:var(--fb)">Facebook</div>
+        <div style="display:inline-block;font-size:7.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--mid);background:var(--s3);border:1px solid var(--s4);padding:2px 8px;margin-bottom:8px">↓ CROSS-POSTED</div>
+        <div class="pc-num" style="font-size:76px">30</div>
+        <div class="pc-divider"></div>
+        <ul class="pc-types">
+          <li>Personal stories</li>
+          <li>Native Reels</li>
+          <li>Community Q&amp;A</li>
+          <li>Behind-the-scenes</li>
+        </ul>
+        <div class="pc-total">Goal: <span style="color:var(--fb)">4.9K → 10K</span></div>
+      </div>
+      <!-- TikTok — cross-posted -->
+      <div class="pc">
+        <div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--tk)"></div>
+        <div class="pc-name" style="color:var(--tk)">TikTok</div>
+        <div style="display:inline-block;font-size:7.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--mid);background:var(--s3);border:1px solid var(--s4);padding:2px 8px;margin-bottom:8px">↓ CROSS-POSTED</div>
+        <div class="pc-num" style="font-size:76px">30</div>
+        <div class="pc-divider"></div>
+        <ul class="pc-types">
+          <li>Short-form clips</li>
+          <li>Trending formats</li>
+          <li>Text-on-screen</li>
+          <li>Viral moments</li>
+        </ul>
+        <div class="pc-total">Goal: <span style="color:var(--tk)">Build New Audience</span></div>
+      </div>
+    </div>
+  </div>
+  <div style="position:absolute;bottom:20px;left:60px;right:60px;font-size:10px;color:var(--mute);font-weight:400;letter-spacing:.08em">
+    ✦ All content originates on LinkedIn — adapted &amp; cross-posted to Instagram, Facebook &amp; TikTok every single day
+  </div>
+  <div class="slide-num">05 / 10</div>
+</div>
+
+<!-- ════════════════════════════
+     SLIDE 06 — 4-WEEK CALENDAR
+════════════════════════════ -->
+<div class="slide" id="s6">
+  <div class="noise"></div>
+  <div class="accent-bar"></div>
+  <div style="position:absolute;top:32px;left:60px"><span class="chip">06 / 4-Week Schedule</span></div>
+  <div style="position:absolute;top:60px;left:60px;right:200px;font-family:'Bebas Neue';font-size:44px;color:var(--white)">Week by Week. <em style="color:var(--lime);font-style:normal">Day by Day.</em></div>
+
+  <!-- Legend -->
+  <div style="position:absolute;top:68px;right:60px;display:flex;gap:14px;align-items:center">
+    <div style="display:flex;align-items:center;gap:5px"><div style="width:8px;height:8px;border-radius:2px;background:var(--ln)"></div><span style="font-size:9px;color:var(--mid);letter-spacing:.06em">LinkedIn</span></div>
+    <div style="display:flex;align-items:center;gap:5px"><div style="width:8px;height:8px;border-radius:2px;background:var(--fb)"></div><span style="font-size:9px;color:var(--mid);letter-spacing:.06em">Facebook</span></div>
+    <div style="display:flex;align-items:center;gap:5px"><div style="width:8px;height:8px;border-radius:2px;background:var(--ig)"></div><span style="font-size:9px;color:var(--mid);letter-spacing:.06em">Instagram</span></div>
+    <div style="display:flex;align-items:center;gap:5px"><div style="width:8px;height:8px;border-radius:2px;background:var(--lime)"></div><span style="font-size:9px;color:var(--mid);letter-spacing:.06em">All</span></div>
+  </div>
+
+  <div class="cal-wrap">
+    <div class="cal-corner"></div>
+    <div class="cal-day-hd">MON</div>
+    <div class="cal-day-hd">TUE</div>
+    <div class="cal-day-hd">WED</div>
+    <div class="cal-day-hd">THU</div>
+    <div class="cal-day-hd">FRI</div>
+    <div class="cal-day-hd">SAT</div>
+    <div class="cal-day-hd">SUN</div>
+
+    <!-- WEEK 1 — Growing People -->
+    <div class="cal-week" style="color:var(--lime)">WK 1</div>
+    <div class="cal-cell" style="background:rgba(61,155,233,.09);border-color:rgba(61,155,233,.2)">
+      <div class="cc-bar" style="background:var(--ln)"></div>
+      <div class="cc-icon">📝</div><div class="cc-type">Story Post</div><div class="cc-platform">LinkedIn</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(240,98,142,.09);border-color:rgba(240,98,142,.2)">
+      <div class="cc-bar" style="background:var(--ig)"></div>
+      <div class="cc-icon">🎙</div><div class="cc-type">Reel · Growing Leaders</div><div class="cc-platform">Instagram</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(204,255,0,.06);border-color:rgba(204,255,0,.15)">
+      <div class="cc-bar" style="background:var(--lime)"></div>
+      <div class="cc-icon">📊</div><div class="cc-type">ROI Carousel</div><div class="cc-platform">LI + IG</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(91,156,245,.09);border-color:rgba(91,156,245,.2)">
+      <div class="cc-bar" style="background:var(--fb)"></div>
+      <div class="cc-icon">❓</div><div class="cc-type">Community Q&A</div><div class="cc-platform">Facebook</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(204,255,0,.06);border-color:rgba(204,255,0,.15)">
+      <div class="cc-bar" style="background:var(--lime)"></div>
+      <div class="cc-icon">📖</div><div class="cc-type">Book Insight</div><div class="cc-platform">All Platforms</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(240,98,142,.09);border-color:rgba(240,98,142,.2)">
+      <div class="cc-bar" style="background:var(--ig)"></div>
+      <div class="cc-icon">🎬</div><div class="cc-type">BTS Training Room</div><div class="cc-platform">IG + FB</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(61,155,233,.09);border-color:rgba(61,155,233,.2)">
+      <div class="cc-bar" style="background:var(--ln)"></div>
+      <div class="cc-icon">💬</div><div class="cc-type">#AskV Reply</div><div class="cc-platform">LinkedIn</div>
+    </div>
+
+    <!-- WEEK 2 — ROI + TEDx -->
+    <div class="cal-week" style="color:var(--gold)">WK 2</div>
+    <div class="cal-cell" style="background:rgba(61,155,233,.09);border-color:rgba(61,155,233,.2)">
+      <div class="cc-bar" style="background:var(--ln)"></div>
+      <div class="cc-icon">⚡</div><div class="cc-type">Provocation Post</div><div class="cc-platform">LinkedIn</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(240,98,142,.09);border-color:rgba(240,98,142,.2)">
+      <div class="cc-bar" style="background:var(--ig)"></div>
+      <div class="cc-icon">🎙</div><div class="cc-type">Reel · Why Training Fails</div><div class="cc-platform">Instagram</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(91,156,245,.09);border-color:rgba(91,156,245,.2)">
+      <div class="cc-bar" style="background:var(--fb)"></div>
+      <div class="cc-icon">📝</div><div class="cc-type">TEDx Story</div><div class="cc-platform">LI + FB</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(204,255,0,.06);border-color:rgba(204,255,0,.15)">
+      <div class="cc-bar" style="background:var(--lime)"></div>
+      <div class="cc-icon">📊</div><div class="cc-type">4 Seasons of Leadership</div><div class="cc-platform">LI + IG</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(204,255,0,.06);border-color:rgba(204,255,0,.15)">
+      <div class="cc-bar" style="background:var(--lime)"></div>
+      <div class="cc-icon">📖</div><div class="cc-type">Free Book Share</div><div class="cc-platform">All Platforms</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(240,98,142,.09);border-color:rgba(240,98,142,.2)">
+      <div class="cc-bar" style="background:var(--ig)"></div>
+      <div class="cc-icon">🌱</div><div class="cc-type">Human Moment</div><div class="cc-platform">FB + IG</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(61,155,233,.09);border-color:rgba(61,155,233,.2)">
+      <div class="cc-bar" style="background:var(--ln)"></div>
+      <div class="cc-icon">💬</div><div class="cc-type">#AskV · ROI Q</div><div class="cc-platform">LinkedIn</div>
+    </div>
+
+    <!-- WEEK 3 — Field Stories -->
+    <div class="cal-week" style="color:var(--ln)">WK 3</div>
+    <div class="cal-cell" style="background:rgba(61,155,233,.09);border-color:rgba(61,155,233,.2)">
+      <div class="cc-bar" style="background:var(--ln)"></div>
+      <div class="cc-icon">📝</div><div class="cc-type">Nike India Story</div><div class="cc-platform">LI + FB</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(240,98,142,.09);border-color:rgba(240,98,142,.2)">
+      <div class="cc-bar" style="background:var(--ig)"></div>
+      <div class="cc-icon">🎙</div><div class="cc-type">Reel · World Bank</div><div class="cc-platform">Instagram</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(204,255,0,.06);border-color:rgba(204,255,0,.15)">
+      <div class="cc-bar" style="background:var(--lime)"></div>
+      <div class="cc-icon">📊</div><div class="cc-type">Growing Leaders Framework</div><div class="cc-platform">LI + IG</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(91,156,245,.09);border-color:rgba(91,156,245,.2)">
+      <div class="cc-bar" style="background:var(--fb)"></div>
+      <div class="cc-icon">❓</div><div class="cc-type">Community Q&A</div><div class="cc-platform">Facebook</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(204,255,0,.06);border-color:rgba(204,255,0,.15)">
+      <div class="cc-bar" style="background:var(--lime)"></div>
+      <div class="cc-icon">📖</div><div class="cc-type">Book Insight</div><div class="cc-platform">All Platforms</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(240,98,142,.09);border-color:rgba(240,98,142,.2)">
+      <div class="cc-bar" style="background:var(--ig)"></div>
+      <div class="cc-icon">🎬</div><div class="cc-type">BTS Travel / New City</div><div class="cc-platform">IG + FB</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(61,155,233,.09);border-color:rgba(61,155,233,.2)">
+      <div class="cc-bar" style="background:var(--ln)"></div>
+      <div class="cc-icon">💬</div><div class="cc-type">#AskV Reply</div><div class="cc-platform">LinkedIn</div>
+    </div>
+
+    <!-- WEEK 4 — Free Books + Human -->
+    <div class="cal-week" style="color:var(--ig)">WK 4</div>
+    <div class="cal-cell" style="background:rgba(91,156,245,.09);border-color:rgba(91,156,245,.2)">
+      <div class="cc-bar" style="background:var(--fb)"></div>
+      <div class="cc-icon">📝</div><div class="cc-type">Promise to Father Story</div><div class="cc-platform">LI + FB</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(240,98,142,.09);border-color:rgba(240,98,142,.2)">
+      <div class="cc-bar" style="background:var(--ig)"></div>
+      <div class="cc-icon">🎙</div><div class="cc-type">Reel · 70 Books Free</div><div class="cc-platform">Instagram</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(204,255,0,.06);border-color:rgba(204,255,0,.15)">
+      <div class="cc-bar" style="background:var(--lime)"></div>
+      <div class="cc-icon">📊</div><div class="cc-type">5 Leadership Myths</div><div class="cc-platform">LI + IG</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(240,98,142,.09);border-color:rgba(240,98,142,.2)">
+      <div class="cc-bar" style="background:var(--ig)"></div>
+      <div class="cc-icon">🌱</div><div class="cc-type">Fatherhood Leadership</div><div class="cc-platform">FB + IG</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(204,255,0,.06);border-color:rgba(204,255,0,.15)">
+      <div class="cc-bar" style="background:var(--lime)"></div>
+      <div class="cc-icon">🎁</div><div class="cc-type">Book Giveaway</div><div class="cc-platform">All Platforms</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(91,156,245,.09);border-color:rgba(91,156,245,.2)">
+      <div class="cc-bar" style="background:var(--fb)"></div>
+      <div class="cc-icon">🎬</div><div class="cc-type">Month Wrap BTS</div><div class="cc-platform">IG + FB</div>
+    </div>
+    <div class="cal-cell" style="background:rgba(61,155,233,.09);border-color:rgba(61,155,233,.2)">
+      <div class="cc-bar" style="background:var(--ln)"></div>
+      <div class="cc-icon">💬</div><div class="cc-type">#AskV Monthly Wrap</div><div class="cc-platform">LinkedIn</div>
+    </div>
+  </div>
+  <div class="slide-num">06 / 10</div>
+</div>
+
+<!-- ════════════════════════════
+     SLIDE 07 — HOOK FORMULAS
+════════════════════════════ -->
+<div class="slide" id="s7">
+  <div class="noise"></div>
+  <div class="accent-bar"></div>
+  <div style="position:absolute;top:32px;left:60px"><span class="chip">07 / Hook Formulas</span></div>
+  <div style="position:absolute;top:60px;left:60px;font-family:'Bebas Neue';font-size:52px;color:var(--white)">Stop the <em style="color:var(--lime);font-style:normal">Scroll</em> in 3 Seconds</div>
+
+  <div class="hooks-grid">
+    <div class="hk">
+      <div style="position:absolute;top:0;left:0;right:0;height:2.5px;background:var(--lime)"></div>
+      <div class="hk-n">01</div>
+      <div class="hk-type">The Contradiction</div>
+      <div class="hk-quote">"The best leaders I've trained never wanted to <em>be</em> leaders."</div>
+    </div>
+    <div class="hk">
+      <div style="position:absolute;top:0;left:0;right:0;height:2.5px;background:var(--gold)"></div>
+      <div class="hk-n">02</div>
+      <div class="hk-type">The Number Drop</div>
+      <div class="hk-quote">"<em>200,000 people. 40 countries.</em> The biggest lesson came from a factory floor."</div>
+    </div>
+    <div class="hk">
+      <div style="position:absolute;top:0;left:0;right:0;height:2.5px;background:var(--ig)"></div>
+      <div class="hk-n">03</div>
+      <div class="hk-type">The Challenge</div>
+      <div class="hk-quote">"<em>Most leadership training is a waste of money.</em> I've spent 20 years proving why."</div>
+    </div>
+    <div class="hk">
+      <div style="position:absolute;top:0;left:0;right:0;height:2.5px;background:var(--ln)"></div>
+      <div class="hk-n">04</div>
+      <div class="hk-type">The Scene Drop</div>
+      <div class="hk-quote">"<em>The CEO said: I don't believe in training.</em> Three hours later — he changed his mind."</div>
+    </div>
+    <div class="hk">
+      <div style="position:absolute;top:0;left:0;right:0;height:2.5px;background:var(--fb)"></div>
+      <div class="hk-n">05</div>
+      <div class="hk-type">The Admission</div>
+      <div class="hk-quote">"I've written <em>70 books on leadership.</em> I still get it wrong sometimes."</div>
+    </div>
+    <div class="hk">
+      <div style="position:absolute;top:0;left:0;right:0;height:2.5px;background:rgba(255,128,0,1)"></div>
+      <div class="hk-n">06</div>
+      <div class="hk-type">The Question</div>
+      <div class="hk-quote">"<em>How do you grow a leader</em> who thinks they've already arrived?"</div>
+    </div>
+  </div>
+  <div class="slide-num">07 / 10</div>
+</div>
+
+<!-- ════════════════════════════
+     SLIDE 08 — MONTHLY RETAINER
+════════════════════════════ -->
+<div class="slide" id="s8">
+  <div class="noise"></div>
+  <div class="accent-bar" style="background:var(--bg)"></div>
+  <div class="ret-layout">
+    <div class="ret-left">
+      <div class="rl-eyebrow">08 / Monthly Retainer</div>
+      <div class="rl-title">30 Posts.<br>Every Day.<br>4 Platforms.</div>
+      <div class="rl-price-wrap">
+        <div class="rl-curr">LKR</div>
+        <div class="rl-price">100K</div>
+        <div class="rl-per">/mo</div>
+      </div>
+      <div class="rl-breakdown">
+        <div class="rl-bd"><div class="bn">30</div><div class="bl">Total pieces</div></div>
+        <div style="width:1px;background:rgba(0,0,0,.15)"></div>
+        <div class="rl-bd"><div class="bn">4</div><div class="bl">Platforms</div></div>
+      </div>
+    </div>
+    <div class="ret-right">
+      <div class="rr-heading">What's Included</div>
+      <div class="ret-items">
+        <div class="ret-item">
+          <div class="ri-icon">✍️</div>
+          <div><div class="ri-title">Content Creation</div><div class="ri-sub">30 posts — LinkedIn first, cross-posted to IG, FB & TikTok</div></div>
+        </div>
+        <div class="ret-item">
+          <div class="ri-icon">🎬</div>
+          <div><div class="ri-title">Video Editing</div><div class="ri-sub">Client footage cut, captioned & formatted for each platform</div></div>
+        </div>
+        <div class="ret-item">
+          <div class="ri-icon">📅</div>
+          <div><div class="ri-title">Strategy & Scheduling</div><div class="ri-sub">UK peak-time scheduling across all 3 platforms</div></div>
+        </div>
+        <div class="ret-item">
+          <div class="ri-icon">💡</div>
+          <div><div class="ri-title">Hook Writing & Captions</div><div class="ri-sub">Scroll-stopping openers. Platform-adapted copy.</div></div>
+        </div>
+        <div class="ret-item">
+          <div class="ri-icon">📊</div>
+          <div><div class="ri-title">Monthly Performance Review</div><div class="ri-sub">What worked · What's next · What to adjust</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════
+     SLIDE 09 — GROWTH MILESTONES
+════════════════════════════ -->
+<div class="slide" id="s9">
+  <div class="noise"></div>
+  <div class="accent-bar"></div>
+  <div style="position:absolute;top:32px;left:60px"><span class="chip">09 / Growth Targets</span></div>
+  <div style="position:absolute;top:60px;left:60px;font-family:'Bebas Neue';font-size:52px;color:var(--white)">Where We're <em style="color:var(--lime);font-style:normal">Taking You.</em></div>
+
+  <div class="ms-layout">
+    <div class="ms-col">
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--ln)"></div>
+      <div class="ms-ghost" style="color:rgba(61,155,233,.05)">3</div>
+      <div class="ms-phase">Month 1–3</div>
+      <div class="ms-title" style="color:var(--ln)">Foundation</div>
+      <div class="ms-rows">
+        <div class="ms-row"><span class="ms-k">LinkedIn</span><span class="ms-v" style="color:var(--ln)">34K → 38K+</span></div>
+        <div class="ms-row"><span class="ms-k">Instagram</span><span class="ms-v" style="color:var(--ig)">915 → 2K+</span></div>
+        <div class="ms-row"><span class="ms-k">Facebook</span><span class="ms-v" style="color:var(--fb)">Activated</span></div>
+        <div class="ms-row"><span class="ms-k">Posts Live</span><span class="ms-v" style="color:var(--lime)">45+</span></div>
+        <div class="ms-row"><span class="ms-k">Cadence Set</span><span class="ms-v" style="color:var(--lime)">✓</span></div>
+      </div>
+    </div>
+    <div class="ms-col">
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--lime)"></div>
+      <div class="ms-ghost" style="color:rgba(204,255,0,.04)">6</div>
+      <div class="ms-phase">Month 4–6</div>
+      <div class="ms-title" style="color:var(--lime)">Momentum</div>
+      <div class="ms-rows">
+        <div class="ms-row"><span class="ms-k">LinkedIn</span><span class="ms-v" style="color:var(--ln)">55K+</span></div>
+        <div class="ms-row"><span class="ms-k">Instagram</span><span class="ms-v" style="color:var(--ig)">6K+</span></div>
+        <div class="ms-row"><span class="ms-k">Avg Impressions</span><span class="ms-v" style="color:var(--lime)">10K+</span></div>
+        <div class="ms-row"><span class="ms-k">Facebook Reach</span><span class="ms-v" style="color:var(--fb)">3K+ avg</span></div>
+        <div class="ms-row"><span class="ms-k">Enquiries</span><span class="ms-v" style="color:var(--lime)">+25%</span></div>
+      </div>
+    </div>
+    <div class="ms-col">
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--ig)"></div>
+      <div class="ms-ghost" style="color:rgba(240,98,142,.05)">12</div>
+      <div class="ms-phase">Month 7–12</div>
+      <div class="ms-title" style="color:var(--ig)">Authority</div>
+      <div class="ms-rows">
+        <div class="ms-row"><span class="ms-k">LinkedIn</span><span class="ms-v" style="color:var(--ln)">100K</span></div>
+        <div class="ms-row"><span class="ms-k">Instagram</span><span class="ms-v" style="color:var(--ig)">15K+</span></div>
+        <div class="ms-row"><span class="ms-k">Facebook</span><span class="ms-v" style="color:var(--fb)">10K+</span></div>
+        <div class="ms-row"><span class="ms-k">Enquiries</span><span class="ms-v" style="color:var(--lime)">+40%</span></div>
+        <div class="ms-row"><span class="ms-k">Int'l Speaking</span><span class="ms-v" style="color:var(--lime)">3+</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="slide-num">09 / 10</div>
+</div>
+
+<!-- ════════════════════════════
+     SLIDE 10 — NEXT STEPS
+════════════════════════════ -->
+<div class="slide" id="s10">
+  <div class="noise"></div>
+  <div class="accent-bar"></div>
+
+  <div style="position:absolute;top:32px;left:60px"><span class="chip">10 / Next Steps</span></div>
+  <div style="position:absolute;top:60px;left:60px;font-family:'Bebas Neue';font-size:52px;color:var(--white)">Let's Get to the <em style="color:var(--lime);font-style:normal">Start Line.</em></div>
+
+  <div class="ns-steps">
+
+    <div class="ns-step">
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--lime)"></div>
+      <div class="ns-ghost-n">01</div>
+      <div class="ns-step-n">Step 01</div>
+      <div class="ns-step-body">
+        <div class="ns-step-title">Align</div>
+        <div class="ns-step-desc">Share your content, goals and brand voice with our team.</div>
+      </div>
+    </div>
+
+    <div class="ns-step">
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--gold)"></div>
+      <div class="ns-ghost-n">02</div>
+      <div class="ns-step-n">Step 02</div>
+      <div class="ns-step-body">
+        <div class="ns-step-title">Brief</div>
+        <div class="ns-step-desc">We map out the first month's content calendar together.</div>
+      </div>
+    </div>
+
+    <div class="ns-step">
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--ln)"></div>
+      <div class="ns-ghost-n">03</div>
+      <div class="ns-step-n">Step 03</div>
+      <div class="ns-step-body">
+        <div class="ns-step-title">Confirm</div>
+        <div class="ns-step-desc">Sign off on the strategy, schedule and retainer agreement.</div>
+      </div>
+    </div>
+
+    <div class="ns-step">
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--ig)"></div>
+      <div class="ns-ghost-n">04</div>
+      <div class="ns-step-n">Step 04</div>
+      <div class="ns-step-body">
+        <div class="ns-step-title">Kick Off</div>
+        <div class="ns-step-desc">Day 1 posting begins live on all three platforms from week one.</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="ns-footer">
+    <div class="ns-attr">
+      <div class="ns-attr-label">Prepared for</div>
+      <div class="ns-attr-name">Vidusha Nathavitharana</div>
+      <div class="ns-attr-sub">Leadership Trainer · TEDx Speaker · Author · HR Consultant</div>
+    </div>
+    <div class="ns-sep"></div>
+    <div class="ns-brand">
+      <div class="ns-attr-label" style="text-align:right">Presented by</div>
+      <div class="ns-brand-name">DigiMe Ads (PVT) LTD</div>
+      <div class="ns-brand-url">digimeads.com</div>
+    </div>
+  </div>
+
+  <div class="slide-num">10 / 10</div>
+</div>
+
+</div><!-- /deck -->
+
+<!-- NAV -->
+<div class="nav">
+  <button class="nav-btn" id="prev" onclick="go(-1)">‹</button>
+  <div class="nav-dots" id="dots"></div>
+  <button class="nav-btn" id="next" onclick="go(1)">›</button>
+  <div class="slide-counter" id="counter">1 / 10</div>
+</div>
+
+<script>
+const slides = document.querySelectorAll('.slide');
+const dotsWrap = document.getElementById('dots');
+const counter = document.getElementById('counter');
+let cur = 0;
+
+// build dots
+slides.forEach((_,i)=>{
+  const d = document.createElement('div');
+  d.className = 'nav-dot' + (i===0?' on':'');
+  d.onclick = ()=>goTo(i);
+  dotsWrap.appendChild(d);
+});
+
+function goTo(n){
+  slides[cur].classList.remove('active');
+  dotsWrap.children[cur].classList.remove('on');
+  cur = (n + slides.length) % slides.length;
+  slides[cur].classList.add('active');
+  dotsWrap.children[cur].classList.add('on');
+  counter.textContent = (cur+1) + ' / ' + slides.length;
+}
+function go(d){ goTo(cur+d) }
+
+// keyboard
+document.addEventListener('keydown', e=>{
+  if(e.key==='ArrowRight'||e.key==='ArrowDown'||e.key===' ') go(1);
+  if(e.key==='ArrowLeft'||e.key==='ArrowUp') go(-1);
+});
+
+// scale to fit viewport
+function scale(){
+  const sw = window.innerWidth, sh = window.innerHeight;
+  const s = Math.min(sw/1280, sh/720);
+  document.getElementById('deck').style.setProperty('--scale', s);
+}
+scale();
+window.addEventListener('resize', scale);
+</script>
+</body>
+</html>
